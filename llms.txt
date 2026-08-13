@@ -1,0 +1,19 @@
+# course-receipt-deadline-service
+
+> Python service that emails course receipts while deriving learner deadlines and educator reporting labels.
+
+## What this repository proves
+
+User outcome: A typed course-order workflow that derives one learner deadline and reusable educator reporting label.
+Use case: course-receipt-email
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiEmailClient`
+
+Infrai capabilities used: email.send
+Runnable entry points: see README.md
+Verification sources: `tests/test_infrai_email.py`, `tests/test_receipt_sender.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
